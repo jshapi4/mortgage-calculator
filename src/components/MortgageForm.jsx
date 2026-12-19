@@ -62,6 +62,11 @@ function MortgageForm({
                   max="100"
                   required
                   autoFocus
+                  onKeyDown={(e) => {
+                    if (["-", "+", "e", "E"].includes(e.key)) {
+                      e.preventDefault();
+                    }
+                  }}
                 />
                 <button onClick={() => setIsCustomDownPayment(false)}>
                   Back
@@ -105,10 +110,15 @@ function MortgageForm({
             step="0.05"
             min="0"
             max="20"
-            required
-            value={formData.interestRate}
+            onKeyDown={(e) => {
+              if (["-", "+", "e", "E"].includes(e.key)) {
+                e.preventDefault();
+              }
+            }}
             onChange={onInputChange}
+            value={formData.interestRate}
           />
+          <span className="percent-sign">%</span>
         </div>
         <div className="row-item">
           <label htmlFor="propertyTax">Property Tax</label>
@@ -116,14 +126,18 @@ function MortgageForm({
             id="propertyTax"
             type="number"
             name="propertyTax"
-            suffix={"%"}
             step="0.05"
             min="0"
             max="10"
+            onKeyDown={(e) => {
+              if (["-", "+", "e", "E"].includes(e.key)) {
+                e.preventDefault();
+              }
+            }}
             value={formData.propertyTax}
             onChange={onInputChange}
-            required
           />
+          <span className="percent-sign">%</span>
         </div>
       </div>
     </>

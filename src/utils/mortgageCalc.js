@@ -4,6 +4,10 @@ const numberOfPayments = loanYears * paymentsPerYear;
 
 function calculateMonthlyPandI(principal, annualInterestRate) {
   const monthlyInterestRate = annualInterestRate / 100 / paymentsPerYear;
+
+  if (monthlyInterestRate === 0) {
+    return (principal / numberOfPayments).toFixed(2);
+  }
   const payment =
     (principal * monthlyInterestRate) /
     (1 - Math.pow(1 + monthlyInterestRate, -numberOfPayments));
