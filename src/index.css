@@ -82,6 +82,11 @@ button.totalsButton {
   gap: 0.5rem;
 }
 
+.monthly-grid .row-item {
+  grid-template-columns: 1fr auto;
+  gap: 0.5rem;
+}
+
 .row-item {
   background: var(--surface);
   padding: 1rem;
