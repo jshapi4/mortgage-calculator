@@ -13,7 +13,7 @@ function App() {
   const [formData, setFormData] = useState({
     homePrice: 400000,
     downPayment: 20,
-    interestRate: 6.3,
+    interestRate: 7.25,
     propertyTax: 1.25,
   });
   const [isCustomDownPayment, setIsCustomDownPayment] = useState(false);

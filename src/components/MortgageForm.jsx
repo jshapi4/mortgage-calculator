@@ -58,6 +58,9 @@ function MortgageForm({
                   name="downPayment"
                   value={formData.downPayment}
                   onChange={onInputChange}
+                  min="0"
+                  max="100"
+                  required
                   autoFocus
                 />
                 <button onClick={() => setIsCustomDownPayment(false)}>
@@ -101,6 +104,8 @@ function MortgageForm({
             name="interestRate"
             step="0.05"
             min="0"
+            max="20"
+            required
             value={formData.interestRate}
             onChange={onInputChange}
           />
@@ -114,8 +119,10 @@ function MortgageForm({
             suffix={"%"}
             step="0.05"
             min="0"
+            max="10"
             value={formData.propertyTax}
             onChange={onInputChange}
+            required
           />
         </div>
       </div>
