@@ -81,6 +81,12 @@ function App() {
           setShowTotals={setShowTotals}
         />
       </section>
+      <footer>
+        Built by JAS ©︎ 2026{" "}
+        <a href="https://github.com/jshapi4/mortgage-calculator/blob/main/README.md">
+          GitHub Repo
+        </a>
+      </footer>
     </>
   );
 }

@@ -139,6 +139,13 @@ button.totalsButton {
   height: auto;
 }
 
+footer {
+  padding-top: 1rem;
+  opacity: 0.7;
+  font-size: 0.7rem;
+  text-align: center;
+}
+
 /* changes layout for mobile devices */
 @media (max-width: 640px) {
   #root {
