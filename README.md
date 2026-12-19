@@ -6,7 +6,7 @@ This app allows the user to see monthly and total costs for a house purchase. Yo
 
 The mortgage calculator is written with HTML, CSS, JavaScript, and the React framework.
 
-<img src="./src/assets/frontendscreenshot.png" alt="Mortgage Calculator screenshot" width="600" />
+<img src="./src/assets/frontEndScreenshot2.png" alt="Mortgage Calculator screenshot" width="600" />
 
 ## Access the Live Link
 
