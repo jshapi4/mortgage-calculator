@@ -66,10 +66,9 @@ function App() {
       <section id="center">
         <div className="hero">
           <img src={houseLogo} alt="house" />
-        </div>
-        <div>
           <h1>Mortgage Calculator</h1>
         </div>
+
         <MortgageForm
           formData={formData}
           onInputChange={handleInputChange}

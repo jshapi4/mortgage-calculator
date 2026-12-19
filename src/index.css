@@ -126,8 +126,15 @@ button.totalsButton {
   margin-top: 0.5rem;
 }
 
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
 .hero img {
-  width: 15%;
+  width: 3.5rem;
   height: auto;
 }
 
