@@ -3,15 +3,18 @@ import { formatCurrency } from "../utils/mortgageCalc";
 function ResultsSummary({ results, showTotals, setShowTotals }) {
   return (
     <>
-      <button
-        className="totalsButton"
-        onClick={() => setShowTotals((prev) => !prev)}
-      >
-        {showTotals ? "Show Monthly" : "Show Totals"}
-      </button>
-      <h2 className="title">
-        {showTotals ? "Totals Over 30 Years" : "Monthly Breakdown"}
-      </h2>
+      <div className="results-header">
+        <h2 className="title">
+          {showTotals ? "Totals (30 Years)" : "Monthly Breakdown"}
+        </h2>
+        <button
+          className="totalsButton"
+          onClick={() => setShowTotals((prev) => !prev)}
+        >
+          {showTotals ? "Show Monthly" : "Show Totals"}
+        </button>
+      </div>
+
       <section className="monthly-grid form-box">
         {!showTotals ? (
           <>
