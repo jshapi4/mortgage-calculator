@@ -91,10 +91,6 @@ button.totalsButton {
   align-items: center;
 }
 
-.row-item strong {
-  font-weight: inherit;
-}
-
 .button-group {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
@@ -128,4 +124,24 @@ button.totalsButton {
 .hero img {
   width: 15%;
   height: auto;
+}
+
+/* changes layout for mobile devices */
+@media (max-width: 640px) {
+  #root {
+    padding: 1rem;
+  }
+
+  .row-item {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .button-group {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .button-group button:last-child {
+    grid-column: 1 / -1;
+  }
 }

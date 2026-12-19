@@ -88,7 +88,7 @@ function MortgageForm({
 
                 <button
                   className={
-                    standardOptions.includes(formData.downPayment)
+                    standardOptions.includes(String(formData.downPayment))
                       ? ""
                       : "active"
                   }
