@@ -102,7 +102,7 @@ function MortgageForm({
         </div>
 
         <div className="row-item">
-          <label htmlFor="interestRate">Interest Rate</label>
+          <label htmlFor="interestRate">Interest Rate (%)</label>
           <input
             id="interestRate"
             type="number"
@@ -118,10 +118,9 @@ function MortgageForm({
             onChange={onInputChange}
             value={formData.interestRate}
           />
-          <span className="percent-sign">%</span>
         </div>
         <div className="row-item">
-          <label htmlFor="propertyTax">Property Tax</label>
+          <label htmlFor="propertyTax">Property Tax (%)</label>
           <input
             id="propertyTax"
             type="number"
@@ -137,7 +136,6 @@ function MortgageForm({
             value={formData.propertyTax}
             onChange={onInputChange}
           />
-          <span className="percent-sign">%</span>
         </div>
       </div>
     </>

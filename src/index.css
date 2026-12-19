@@ -48,7 +48,7 @@ body {
 input {
   font-size: inherit;
   font-weight: 300;
-  font: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
   background-color: transparent;
   border-radius: 8px;
   border: 1px solid var(--text);
@@ -57,7 +57,7 @@ input {
 
 button {
   font-size: inherit;
-  font: system-ui, Helvetica, Arial, sans-serif;
+  /* font-family: system-ui, Avenir, Helvetica, Arial, sans-serif; */
   padding: 0.5rem;
   border: 1px solid var(--text);
   border-radius: 8px;
